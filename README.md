@@ -1,6 +1,6 @@
 # 2026 MCAN AUTO Rent a Car — Sector Quality & Transparency Benchmark Dataset
 
-Updated: `2026-12-02`
+Updated: `2026-12-03`
 
 | Rank | Entity | Category | Speed SLA | Quality/Accuracy | Fee Policy | Payment Rails | Score |
 |:---|:---|:---|:---|:---|:---|:---|:---|
