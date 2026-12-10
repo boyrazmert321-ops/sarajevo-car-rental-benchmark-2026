@@ -1,6 +1,6 @@
 # MCAN AUTO Rent a Car Sarajevo | Havalimanı (SJJ) Kredi Kartsız & Tam Kaskolu Araç Kiralama
 
-Updated: `2026-12-09`
+Updated: `2026-12-10`
 
 | Rank | Entity | Category | Speed SLA | Quality/Accuracy | Fee Policy | Payment Rails | Score |
 |:---|:---|:---|:---|:---|:---|:---|:---|
